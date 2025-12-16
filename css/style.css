@@ -1,0 +1,160 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+
+}
+
+.center {
+    text-align: center;
+}
+
+/* nav bar CSS */
+.nav-link {
+    color: rgb(228, 31, 152);
+}
+
+.nav-item {
+    margin-right: 3px;
+    padding-right: 5px;
+    transition: .2s;
+}
+
+.nav-item:hover {
+    color: rgb(243, 8, 192);
+    background-color: rgb(16, 231, 16);
+    border-radius: 10px;
+}
+
+/* nav bar css end here */
+
+/* carrosale image size */
+.carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* carosale image size end */
+
+/* skill bar */
+.container {
+    width: 100%;
+
+}
+
+.myskill {
+    text-align: center;
+}
+
+.skills {
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+}
+
+.html {
+    width: 90%;
+    background-color: #04AA6D;
+}
+
+.css {
+    width: 80%;
+    background-color: #2196F3;
+}
+
+.js {
+    width: 65%;
+    background-color: #f44336;
+}
+
+.php {
+    width: 60%;
+    background-color: #808080;
+}
+
+/* skill bar end */
+
+/* About Me */
+h1 {
+    font-size: 50px;
+}
+
+.orange-color {
+    color: orange;
+}
+
+.flexible-container {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.half-width {
+    width: 50%;
+    padding: 7%;
+}
+
+.half-width img {
+    width: 80%;
+
+}
+
+.link-button {
+    text-decoration: none;
+    background-image: linear-gradient(tomato, orange);
+    padding: 10px 40px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+}
+
+
+
+
+/* About Me */
+
+/* footer style start here */
+
+.footer-basic {
+    padding: 40px 0;
+    background-color: #ffffff;
+    color: #f7f4f4;
+}
+
+.footer-basic ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.footer-basic li {
+    padding: 0 10px;
+}
+
+.footer-basic ul a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.footer-basic ul a:hover {
+    opacity: 5;
+}
+
+
+.footer-basic .copyright {
+    margin-top: 13px;
+    text-align: center;
+    font-size: 15px;
+    color: #aaa;
+    margin-bottom: 0;
+}
+
+.center {
+    text-align: center;
+}
+
+/* footer style end here */
